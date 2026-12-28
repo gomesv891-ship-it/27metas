@@ -1,0 +1,8 @@
+{
+  "name": "27 METAS PARA 2027",
+  "description": "Planner pessoal de metas, organização, produtividade e fé para acompanhar toda a sua evolução durante o ano de 2027.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
